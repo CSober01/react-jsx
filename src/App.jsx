@@ -12,6 +12,13 @@ function getCurrentDateTime() {
 }
 
 function IntroSection() {
+  const articleStyles = {
+    container: "article",
+    title: "article-title",
+    body: "article-body",
+    link: "article-link",
+  };
+
   return (
     <div>
       <h3>TechUp Thailand</h3>
@@ -19,7 +26,7 @@ function IntroSection() {
       <a href="https://www.techupth.com/" target="blank">
         techupth.com
       </a>
-      {/* ให้แสดงวันเวลาด้วย Function `getCurrentDateTime` ที่กำหนดไว้ให้ */}
+      <getCurrentDateTime/>
     </div>
   );
 }
